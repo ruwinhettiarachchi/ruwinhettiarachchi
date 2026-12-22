@@ -159,11 +159,15 @@ I enjoy transforming data into meaningful insights, developing interactive dashb
 
 ---
 
-# 🎵 Beyond Work
+## 🎵 Music & Artistic Background
 
-I am also a Musician with a passion for music, creativity, and continuous learning.
+I am a Visharada-qualified musician specializing in instrumental music.
 
-I believe that creativity, analytical thinking, and continuous improvement are valuable in both professional and personal development.
+Music is an important part of my life, allowing me to express creativity, develop discipline, and continuously improve my artistic skills.
+
+**Qualification:** Visharada  
+**Specialization:** Instrumental Music  
+**Instruments:** Guitar 🎸 | Banjo 🎶 | Mandolin 🎵
 
 ---
 
