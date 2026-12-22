@@ -181,4 +181,26 @@ Music is an important part of my life, allowing me to express creativity, develo
 
 ---
 
+# 🚀 Featured Projects
+
+Here are some of my selected projects showcasing my skills in Business Analytics, Power BI, Quality Assurance, Process Excellence, Digitalization, and Research.
+
+### 📊 Business Analytics & Power BI
+
+- [Sales Performance & Forecasting Dashboard](https://github.com/ruwinhettiarachchi/power-bi-sales-performance-dashboard)
+
+### ✅ Quality Assurance & Process Excellence
+
+- [QRB & Quality Monitoring Dashboards](https://github.com/ruwinhettiarachchi/qrb-quality-monitoring-dashboards)
+
+- [Process & 5S Audit Monitoring](https://github.com/ruwinhettiarachchi/process-and-5s-audit-monitoring)
+
+- [Safety Monitoring & SOP Management](https://github.com/ruwinhettiarachchi/safety-and-sop-management)
+
+### 🎓 Academic Research
+
+- [University Research Projects](https://github.com/ruwinhettiarachchi/university-research-projects)
+
+---
+
 ⭐ Always Learning | 📊 Analyzing | ⚙️ Improving | 🎸 Creating
