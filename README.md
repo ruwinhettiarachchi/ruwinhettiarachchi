@@ -161,11 +161,11 @@ I enjoy transforming data into meaningful insights, developing interactive dashb
 
 ## 🎵 Music & Artistic Background
 
-I am a Visharada-qualified musician specializing in instrumental music.
+I am a Visharad-qualified musician specializing in instrumental music.
 
 Music is an important part of my life, allowing me to express creativity, develop discipline, and continuously improve my artistic skills.
 
-**Qualification:** Visharada  
+**Qualification:** Visharad
 **Specialization:** Instrumental Music  
 **Instruments:** Guitar 🎸 | Banjo 🎶 | Mandolin 🎵
 
